@@ -1,0 +1,7 @@
+env/
+.env
+__pycache__/
+uploads/
+index.faiss
+chunks.json
+*.pdf
